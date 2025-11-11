@@ -1,0 +1,16 @@
+1: AnoTherPatTerN DATA word AnoTherPatTerN
+2: randomTEXT MixedCASE TeXT DATA SpecialWORD MixedCASE word Pattern1 AnoTherPatTerN
+3: SpecialWORD PaTteRn2 TeXT AnoTherPatTerN AnoTherPatTerN word
+4: Pattern1 PaTteRn2 Pattern1
+5: AnoTherPatTerN PaTteRn2 randomTEXT Pattern1 Pattern1 TeXT
+6: word PaTteRn2 word word SpecialWORD randomTEXT DATA AnoTherPatTerN
+7: Pattern1
+8: AnoTherPatTerN SpecialWORD Pattern1 PaTteRn2 TeXT AnoTherPatTerN
+9: AnoTherPatTerN
+10: word SpecialWORD DATA TeXT SpecialWORD MixedCASE SpecialWORD DATA Pattern1
+11: PaTteRn2
+12: SpecialWORD word randomTEXT word
+13: TeXT MixedCASE TeXT Pattern1 word
+14: AnoTherPatTerN
+15: SpecialWORD
+16: MixedCASE word DATA AnoTherPatTerN word

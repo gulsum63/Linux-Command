@@ -1,0 +1,4 @@
+1: AnoTherPatTerN MixedCASE PaTteRn2
+2: PaTteRn2
+3: AnoTherPatTerN SpecialWORD AnoTherPatTerN
+4: AnoTherPatTerN

@@ -1,0 +1,4 @@
+1: AnoTherPatTerN
+2: word word SpecialWORD TeXT DATA
+3: SpecialWORD MixedCASE DATA Pattern1 PaTteRn2 MixedCASE Pattern1
+4: randomTEXT

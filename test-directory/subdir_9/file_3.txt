@@ -1,0 +1,5 @@
+1: Pattern1 word TeXT PaTteRn2 Pattern1 DATA
+2: PaTteRn2
+3: AnoTherPatTerN
+4: SpecialWORD Pattern1 AnoTherPatTerN PaTteRn2 TeXT DATA
+5: SpecialWORD TeXT word word PaTteRn2 randomTEXT TeXT SpecialWORD

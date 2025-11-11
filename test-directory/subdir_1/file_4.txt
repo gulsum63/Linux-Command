@@ -1,0 +1,6 @@
+1: TeXT DATA DATA word SpecialWORD word randomTEXT PaTteRn2 MixedCASE TeXT
+2: PaTteRn2
+3: Pattern1
+4: PaTteRn2
+5: Pattern1 DATA PaTteRn2 MixedCASE SpecialWORD word DATA MixedCASE
+6: Pattern1
